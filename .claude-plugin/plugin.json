@@ -1,0 +1,1 @@
+{ "name": "buget-tokeni", "version": "0.1.0", "description": "Bandă deasupra promptului cu limitele de utilizare rămase, ora resetării și context", "types": "./types/index.d.ts" }

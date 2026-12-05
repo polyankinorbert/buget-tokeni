@@ -1,0 +1,5 @@
+{
+  "name": "buget-tokeni",
+  "owner": { "name": "polyankinorbert" },
+  "plugins": [{ "name": "buget-tokeni", "source": "./" }]
+}
